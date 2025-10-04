@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/TpN5Leng4/static/css/main.e9249283.css",
+    "main.js": "/TpN5Leng4/static/js/main.3d77eeb1.js",
+    "index.html": "/TpN5Leng4/index.html",
+    "main.e9249283.css.map": "/TpN5Leng4/static/css/main.e9249283.css.map",
+    "main.3d77eeb1.js.map": "/TpN5Leng4/static/js/main.3d77eeb1.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e9249283.css",
+    "static/js/main.3d77eeb1.js"
+  ]
+}
